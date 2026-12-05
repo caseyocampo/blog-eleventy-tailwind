@@ -139,10 +139,10 @@
   .page details ul {
     @apply ml-8 p-4;
   }
-  main article h2 {
-    @apply mt-16 mb-8;
+  article h2 {
+    @apply mt-16 mb-8 font-serif;
   }
-  main article h3,
+  article h3,
   .page h3 {
     @apply mt-8 mb-4;
   }
@@ -150,10 +150,10 @@
   .page ul {
     @apply list-outside list-disc ml-6 my-8;
   }
-  main article p,
-  main article li,
+  article p,
+  article li,
   .page p {
-    @apply mb-5 leading-snug;
+    @apply mb-5;
   }
   article img {
     @apply mb-6 rounded-md shadow-md w-full max-w-xl;
