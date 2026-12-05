@@ -57,12 +57,6 @@
 
 /* Base Styles */
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-heading), Georgia, "Times New Roman", serif;
-}
-
 h1 {
   @apply text-6xl mb-8;
 }
