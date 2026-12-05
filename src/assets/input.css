@@ -287,8 +287,8 @@ header nav > div > a {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  text-align: center;
+  /* justify-content: center;
+  text-align: center; */
 }
 #main:has(> #expertise) > section:first-of-type > div > div:last-child {
   align-items: flex-start;
