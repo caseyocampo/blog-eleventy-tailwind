@@ -3,46 +3,45 @@ layout: "layout.html"
 ---
 
 <article class="mx-auto" id="main">
-  <section>
-    <div class="max-w-default mx-auto clg:mx-auto pt-24 pb-12 border-b mb-16">
+  <section class="px-4 sm:px-8 clg:px-0">
+    <div
+      class="max-w-default mx-auto pt-12 sm:pt-16 lg:pt-24 pb-8 sm:pb-10 lg:pb-12 border-b mb-10 sm:mb-12 lg:mb-16"
+    >
       <a
         href="/"
-        class="font-[system-ui] font-light text-base mb-28 inline-block no-underline hover:underline"
-        ><span aria-hidden="true">&larr;</span> Back to homepage</a
+        class="font-[system-ui] font-light text-base mb-12 sm:mb-16 lg:mb-28 inline-block no-underline hover:underline"
       >
+        <span aria-hidden="true">&larr;</span>
+        Back to homepage
+      </a>
+
       <p
-        class="font-[system-ui] font-light text-base uppercase tracking-wider mb-2"
+        class="font-[system-ui] font-light text-sm sm:text-base uppercase tracking-wider mb-2"
       >
         {{ subheader }}
       </p>
-      <h1 class="font-serif text-8xl">
+
+      <h1
+        class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl leading-[1.1] break-words"
+      >
         {% assign title_words = title | split: " " %} {% for word in title_words
-        %}{% if forloop.last %}<span class="color-forest">{{ word }}</span>{%
-        else %}{{ word }} {% endif %}{% endfor %}
+        %} {% if forloop.last %}
+        <span class="color-forest">{{ word }}</span>
+        {% else %} {{ word }} {% endif %} {% endfor %}
       </h1>
+
       {% if description %}
-      <p>{{ description }}</p>
+      <p class="mt-4 sm:mt-6 text-base sm:text-lg leading-relaxed">
+        {{ description }}
+      </p>
       {% endif %}
     </div>
   </section>
-  <div class="mx-4 clg:mx-auto">
-    <!-- <p
-      class="font-mono text-xl text-stone-600 max-w-default mx-auto mt-12 sm:text-2xl"
+
+  <div class="px-4 sm:px-8 clg:px-0">
+    <div
+      class="post max-w-default mx-auto pb-14 sm:pb-20 lg:pb-24 text-[17px] sm:text-[18px] leading-[1.8]"
     >
-      Posted on {{ page.date | postDate }}
-    </p>
-    <div class="mb-12 post">
-      {% if description %}
-      <p>{{ description }}</p>
-      {% endif %}
-    </div> -->
-    <!-- <div
-      class="post max-w-default mx-auto pb-0 sm:pb-16 border-b border-stone-200 mb-12"
-    >
-      <h2>Table of Contents</h2>
-      {{ content | toc }}
-    </div> -->
-    <div class="post max-w-default mx-auto pb-14 sm:pb-24 text-[18px]">
       {{ content }}
     </div>
   </div>
