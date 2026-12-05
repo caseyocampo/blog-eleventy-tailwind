@@ -98,10 +98,6 @@
   strong {
     font-weight: 700;
   }
-  :focus-visible {
-    outline: 3px solid #a13d15;
-    outline-offset: 4px;
-  }
   @media (min-width: 1024px) {
     body {
       font-size: 1.5rem;
@@ -253,8 +249,7 @@ header nav > div > a {
     width: 100%;
   }
 }
-#menu-list .nav-link:hover,
-#menu-list .nav-link:focus-visible {
+#menu-list .nav-link:hover {
   text-decoration: underline;
 }
 
@@ -400,26 +395,18 @@ footer p {
 }
 
 /* Static interaction states, independent of motion preferences. */
-#main a:focus-visible {
-  outline-offset: 5px;
-}
 #main > section:first-of-type a.bg-forest:hover {
   background-color: #193d2b;
 }
 #main > section:first-of-type a:hover,
-#notes a:hover,
-#notes a:focus-visible {
+#notes a:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-#about a:focus-visible {
-  outline-color: var(--color-ivory);
 }
 
 /* Desktop navigation underline. */
 @media (min-width: 640px) {
-  #menu-list .nav-link:hover,
-  #menu-list .nav-link:focus-visible {
+  #menu-list .nav-link:hover {
     text-decoration: none;
   }
   #menu-list .nav-link::after {
@@ -432,10 +419,6 @@ footer p {
     transform: scaleX(0);
     transform-origin: left;
     pointer-events: none;
-  }
-  #menu-list .nav-link:focus-visible::after {
-    transform: scaleX(1);
-    transition: none;
   }
   @media (hover: hover) and (pointer: fine) {
     #menu-list .nav-link:hover::after {
@@ -528,11 +511,6 @@ footer p {
   }
 }
 @media (forced-colors: active) {
-  :focus-visible,
-  #main a:focus-visible,
-  #about a:focus-visible {
-    outline-color: Highlight;
-  }
   #main > section:first-of-type a.bg-forest {
     border: 1px solid ButtonText;
   }
