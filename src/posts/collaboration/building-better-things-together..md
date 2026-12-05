@@ -1,6 +1,7 @@
 ---
 title: "Building better things together."
-description:
+subheader: "Collaboration"
+description: "On shared responsibility, trust, and the importance of working as a team."
 tags: "post"
 date: "2026-12-05"
 permalink: "/notes/building-better-things-together/"

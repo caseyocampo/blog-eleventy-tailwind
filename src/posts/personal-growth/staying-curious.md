@@ -1,6 +1,7 @@
 ---
 title: "Staying curious."
-description:
+"subheader": "Personal Growth"
+description: "Continuously learning and exploring new ideas."
 tags: "post"
 date: "2026-12-06"
 permalink: "/notes/staying-curious/"

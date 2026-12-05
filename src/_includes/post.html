@@ -13,17 +13,16 @@ layout: "layout.html"
       <p
         class="font-[system-ui] font-light text-base uppercase tracking-wider mb-2"
       >
-        Collaboration
+        {{ subheader }}
       </p>
       <h1 class="font-serif text-8xl">
         {% assign title_words = title | split: " " %} {% for word in title_words
         %}{% if forloop.last %}<span class="color-forest">{{ word }}</span>{%
         else %}{{ word }} {% endif %}{% endfor %}
       </h1>
-      <p>
-        On shared responsibility, trust, and the importance of working as a
-        team.
-      </p>
+      {% if description %}
+      <p>{{ description }}</p>
+      {% endif %}
     </div>
   </section>
   <div class="mx-4 clg:mx-auto">

@@ -1,6 +1,7 @@
 ---
 title: "Empowering others to build inclusively."
-description:
+subheader: "Education"
+description: "Making accessibility approachable, meaningful, and actionable."
 tags: "post"
 date: "2026-11-05"
 permalink: "/notes/empowering-others-to-build-inclusively/"
