@@ -10,7 +10,11 @@ layout: "layout.html"
       >
         Collaboration
       </p>
-      <h1 class="font-serif text-8xl">{{ title }}</h1>
+      <h1 class="font-serif text-8xl">
+        {% assign title_words = title | split: " " %} {% for word in title_words
+        %}{% if forloop.last %}<span class="color-forest">{{ word }}</span>{%
+        else %}{{ word }} {% endif %}{% endfor %}
+      </h1>
       <p>
         On shared responsibility, trust, and the importance of working as a
         team.

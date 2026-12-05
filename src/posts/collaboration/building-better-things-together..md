@@ -2,7 +2,7 @@
 title: "Building better things together."
 description:
 tags: "post"
-date: "2023-01-06"
+date: "2026-12-05"
 permalink: "/posts/building-better-things-together/"
 ---
 
