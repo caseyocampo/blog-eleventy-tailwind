@@ -6,9 +6,9 @@ date: "2023-01-06"
 permalink: "/posts/building-better-things-together/"
 ---
 
-## What I've noticed throughout my career
+## Communicating with intention
 
-One of the most valuable things I’ve learned throughout my career is that to communicate is to collaborate. Effective collaboration requires clear and intentional communication, the courage to speak up, and the trust that we can rely on one another when we don’t have all the answers.
+One of the most valuable things I’ve learned throughout my career is that to communicate is to collaborate. This requires clarity, intention, the courage to speak up, and the trust that we can rely on one another when we don’t have all the answers.
 
 When asking for help, I try to provide context. What have I already tried? What have I learned? Where am I getting stuck? Providing that context respects other people’s time and creates a better starting point for working through challenges together. No one is expected to know everything, and I believe the strongest teams are the ones where people feel comfortable asking for help.
 
@@ -18,10 +18,10 @@ Working in technology means working alongside incredibly intelligent people, oft
 
 There’s value in standing your ground when you believe in a decision, but there’s just as much value in recognizing what others bring to the conversation. Being thoughtful, tactful, and prepared to support your reasoning with research helps build mutual trust.
 
-In accessibility, this means understanding the priorities and challenges of everyone involved. Accessibility is a shared responsibility, and when developers and designers understand how their individual contributions support a common goal, it becomes something we collectively own rather than something one person has to advocate for alone.
+As an accessibility engineer, I’ve learned the importance of understanding the priorities and challenges of everyone involved. Accessibility is a shared responsibility. When developers and designers understand how their individual contributions support a common goal, accessibility becomes part of the team’s collective approach rather than the responsibility of a single advocate.
 
 ## Lessons beyond the workplace
 
-Learning to navigate both easy and challenging conversations, particularly in a fully remote workplace, has taught me lessons that extend beyond my career. My experiences in technology and accessibility have made me a better listener, a more thoughtful thinker, and a more empathetic person.
+One of the unexpected benefits of working in technology and accessibility is how much it has influenced my personal growth. Learning to navigate different personalities, perspectives, and challenging conversations has taught me to listen with greater intention, question my assumptions, and approach differences with empathy.
 
-Being a good teammate means being open to new ideas, sharing what you know, and recognizing when someone else might have a better approach. Ultimately, the quality of what we build together is shaped by the quality of the relationships we build with one another.
+These lessons have carried into my personal life. I’ve become more comfortable with differing opinions and more appreciative of what others can teach me. Whether in our professional or personal lives, meaningful relationships are built on trust, mutual respect, and a willingness to learn from one another.
