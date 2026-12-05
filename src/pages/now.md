@@ -8,9 +8,9 @@ permalink: "/now/"
 
 This page was inspired by <a href="https://nownownow.com/about" target="_blank">Derek Sivers’ nownownow.com {% newtab %}</a>.
 
-<hr aria-hidden="true" class="border-t-0 border-b-0 border-stone-200 dark:border-stone-700" style="margin: 4rem 0; height: 0.5px" />
+<hr aria-hidden="true" class="border-t-0 border-b-0 border-stone-200" style="margin: 4rem 0; height: 0.5px" />
 
-<span class="font-mono text-xl text-stone-600 sm:text-2xl dark:text-stone-300">Last updated May 20th, 2025</span>
+<span class="font-mono text-xl text-stone-600 sm:text-2xl">Last updated May 20th, 2025</span>
 
 ## Here's a bit of what's going on in my life right now:
 
@@ -24,7 +24,7 @@ This page was inspired by <a href="https://nownownow.com/about" target="_blank">
 
 ## Previous updates
 
-<details class="border-stone-200 dark:border-stone-700">
+<details class="border-stone-200">
  <summary>August 22, 2024</summary>
 
 - Recovering from a concussion, banged up elbow and knee thanks to my first rough mountain bike crash
@@ -40,7 +40,7 @@ This page was inspired by <a href="https://nownownow.com/about" target="_blank">
 </section>
 </details>
 
-<details class="border-stone-200 dark:border-stone-700 mb-12">
+<details class="border-stone-200 mb-12">
  <summary>June 29, 2024</summary>
 
 - Taking up a new hobby, mountain biking, for the last few months
@@ -52,6 +52,6 @@ This page was inspired by <a href="https://nownownow.com/about" target="_blank">
 
 </details>
 
-<hr aria-hidden="true" class="border-t-0 border-b-0 border-stone-200 dark:border-stone-700" style="margin: 4rem 0; height: 0.5px" />
+<hr aria-hidden="true" class="border-t-0 border-b-0 border-stone-200" style="margin: 4rem 0; height: 0.5px" />
 
 **P.S.** I don't have social media (except [Linkedin](https://www.linkedin.com/in/caseyocampo/) if you count that). I used to be on it all the time but it's just not my thing anymore. Cal Newport said it best in his Ted Talk <a href="https://www.youtube.com/watch?v=3E7hkPZ-HTk" target="_blank">Quit social media {% newtab %}</a> and in his post <a href="https://calnewport.com/on-digital-minimalism/" target="_blank">On Digital Minimalism {% newtab %}</a>.

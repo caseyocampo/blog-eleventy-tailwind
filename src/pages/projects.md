@@ -11,7 +11,7 @@ permalink: "/projects/"
 
 <div class="max-w-default mx-4 clg:mx-auto">
 	<div
-		class="p-0 border-b border-stone-200 pb-12 mb-16 sm:pb-24 sm:mb-24 dark:border-stone-700"
+		class="p-0 border-b border-stone-200 pb-12 mb-16 sm:pb-24 sm:mb-24"
 	>
 		<h3 class="mb-4">CRUD Starter Template</h3>
 		<div class="flex flex-col sm:flex-row justify-between">
@@ -34,7 +34,7 @@ permalink: "/projects/"
 		</p>
 	</div>
 	<div
-		class="p-0 border-b border-stone-200 pb-12 mb-16 sm:pb-24 sm:mb-24 dark:border-stone-700"
+		class="p-0 border-b border-stone-200 pb-12 mb-16 sm:pb-24 sm:mb-24"
 	>
 		<h3 class="mb-4">Compound Interest Calculator</h3>
 		<div class="flex flex-col sm:flex-row justify-between">
@@ -71,7 +71,7 @@ permalink: "/projects/"
 		</p>
 	</div>
 	<div
-		class="p-0 border-b border-stone-200 pb-12 mb-16 sm:pb-24 sm:mb-24 dark:border-stone-700"
+		class="p-0 border-b border-stone-200 pb-12 mb-16 sm:pb-24 sm:mb-24"
 	>
 		<h3 class="mb-4">Quiz App</h3>
 		<div class="flex flex-col sm:flex-row justify-between">

@@ -3,14 +3,14 @@ layout: "layout.html"
 ---
 
 <article class="mx-auto">
-  <section class="bg-secondary border-b border-stone-200 dark:border-stone-700">
+  <section class="border-b border-stone-200">
     <div class="mx-4 clg:mx-auto">
       <h1 class="max-w-default mx-auto pb-12 pt-24">{{ title }}</h1>
     </div>
   </section>
   <div class="mx-4 clg:mx-auto">
     <p
-      class="font-mono text-xl text-stone-600 max-w-default mx-auto mt-12 sm:text-2xl dark:text-stone-300"
+      class="font-mono text-xl text-stone-600 max-w-default mx-auto mt-12 sm:text-2xl"
     >
       Posted on {{ page.date | postDate }}
     </p>
@@ -20,7 +20,7 @@ layout: "layout.html"
       {% endif %}
     </div>
     <div
-      class="post max-w-default mx-auto pb-0 sm:pb-16 border-b border-stone-200 dark:border-stone-700 mb-12"
+      class="post max-w-default mx-auto pb-0 sm:pb-16 border-b border-stone-200 mb-12"
     >
       <h2>Table of Contents</h2>
       {{ content | toc }}
