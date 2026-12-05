@@ -3,7 +3,7 @@ title: "Building better things together."
 description:
 tags: "post"
 date: "2026-12-05"
-permalink: "/posts/building-better-things-together/"
+permalink: "/notes/building-better-things-together/"
 ---
 
 ## Communicating with intention

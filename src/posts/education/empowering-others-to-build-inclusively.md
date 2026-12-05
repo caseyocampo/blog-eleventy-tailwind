@@ -3,7 +3,7 @@ title: "Empowering others to build inclusively."
 description:
 tags: "post"
 date: "2026-11-05"
-permalink: "/posts/empowering-others-to-build-inclusively/"
+permalink: "/notes/empowering-others-to-build-inclusively/"
 ---
 
 ## Teaching the why, not just the how

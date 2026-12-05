@@ -3,7 +3,7 @@ title: "Staying curious."
 description:
 tags: "post"
 date: "2026-12-06"
-permalink: "/posts/staying-curious/"
+permalink: "/notes/staying-curious/"
 ---
 
 ## Communicating with intention
