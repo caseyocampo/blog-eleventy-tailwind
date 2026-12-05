@@ -174,14 +174,6 @@ strong {
   font-family: var(--font-mono), monospace, sans-serif;
 }
 
-.skip-link {
-  @apply absolute inline-block opacity-0 -z-10 top-2.5 sm:top-3.5;
-}
-
-.skip-link:focus {
-  @apply opacity-100 z-10;
-}
-
 .about-description a {
   @apply text-3xl;
 }

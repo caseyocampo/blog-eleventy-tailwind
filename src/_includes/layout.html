@@ -3,12 +3,12 @@
   {% include "head.html" %}
   <header class="px-4 py-4 sm:py-6">
     <div class="w-full m-auto sm:max-w-default">
+      <a
+        href="#main"
+        class="skip-link block h-0 overflow-hidden p-0 w-full bg-forest color-ivory outline-offset-2 hover:text-white no-underline hover:underline focus:h-auto focus:overflow-visible focus:p-2 focus:mb-4 focus:underline"
+        >Skip to main content</a
+      >
       <nav class="flex-col flex sm:flex-row sm:items-center">
-        <a
-          href="#main"
-          class="skip-link bg-stone-900 text-stone-100 py-3 px-6 sm:py-4 sm:px-12 outline-offset-2 hover:text-orange-300"
-          >Skip to main content</a
-        >
         <div class="flex w-full justify-between sm:mb-0">
           <a href="/" class="flex items-center no-underline gap-0 sm:gap-2">
             <span class="text-xl ml-0 sm:text-3xl font-bold"
@@ -26,13 +26,6 @@
         <ul id="menu-list" class="hidden mt-8 ml-0.5 sm:mt-0 sm:flex sm:gap-6">
           <li>
             <a
-              href="#about"
-              class="nav-link w-full block mb-4 sm:mb-0 font-[system-ui] font-light text-[18px]"
-              >About</a
-            >
-          </li>
-          <li>
-            <a
               href="#expertise"
               class="nav-link w-full block mb-4 sm:mb-0 font-[system-ui] font-light text-[18px]"
               >Expertise</a
@@ -47,6 +40,13 @@
           </li>
           <li>
             <a
+              href="#about"
+              class="nav-link w-full block mb-4 sm:mb-0 font-[system-ui] font-light text-[18px]"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
               href="#contact"
               class="nav-link w-full block mb-4 sm:mb-0 font-[system-ui] font-light text-[18px]"
               >Contact</a
@@ -57,25 +57,37 @@
       </nav>
     </div>
   </header>
-  <main id="main">
-    <div class="p-0">{{ content }}</div>
-  </main>
+  <div class="p-0">{{ content }}</div>
   <footer class="border-t border-stone-200">
     <div
       class="block pb-8 sm:flex sm:justify-between max-w-default mx-4 clg:mx-auto"
     >
-      <section class="w-full sm:w-1/2" id="contact">
-        <h2 class="mt-24 mb-12 sm:my-24">Contact</h2>
+      <section class="w-full sm:w-1/2 my-24" id="contact">
+        <h2 class="font-body uppercase text-base tracking-widest mb-10">
+          Contact
+        </h2>
+        <p class="mb-16 font-serif text-5xl">Let's talk.</p>
         <ul class="flex flex-col mb-12 sm:mb-24">
           <li>
-            <a href="https://www.linkedin.com/in/caseyocampo/" target="_blank"
+            <a
+              href="https://www.linkedin.com/in/caseyocampo/"
+              target="_blank"
+              class="text-[18px]"
               >LinkedIn
-              <span aria-label="- opens in a new tab">&#x2197;</span></a
+              <span aria-label="- opens in a new tab" class="text-[18px]"
+                >&#x2197;</span
+              ></a
             >
           </li>
           <li>
-            <a href="https://github.com/caseyocampo" target="_blank"
-              >GitHub <span aria-label="- opens in a new tab">&#x2197;</span></a
+            <a
+              href="https://github.com/caseyocampo"
+              target="_blank"
+              class="text-[18px]"
+              >GitHub
+              <span aria-label="- opens in a new tab" class="text-[18px]"
+                >&#x2197;</span
+              ></a
             >
           </li>
         </ul>
