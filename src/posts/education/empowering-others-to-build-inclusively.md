@@ -6,22 +6,22 @@ date: "2026-11-05"
 permalink: "/posts/empowering-others-to-build-inclusively/"
 ---
 
-## Communicating with intention
+## Teaching the why, not just the how
 
-One of the most valuable things I’ve learned throughout my career is that to communicate is to collaborate. This requires clarity, intention, the courage to speak up, and the trust that we can rely on one another when we don’t have all the answers.
+While web accessibility is no longer as niche as it once was, it’s still a relatively new topic for many developers and designers. Accessibility is often perceived as a checklist of requirements rather than a set of principles grounded in human needs. I’ve found that when people understand the reasoning behind these requirements, the concepts themselves become much easier to grasp.
 
-When asking for help, I try to provide context. What have I already tried? What have I learned? Where am I getting stuck? Providing that context respects other people’s time and creates a better starting point for working through challenges together. No one is expected to know everything, and I believe the strongest teams are the ones where people feel comfortable asking for help.
+I see these knowledge gaps as opportunities to connect with others and share what I’ve learned. Whether I’m leaving feedback on a Figma design or documenting findings in a code audit, I try to explain why something matters rather than simply prescribing a solution.
 
-## Finding common ground
+## Meeting people where they are
 
-Working in technology means working alongside incredibly intelligent people, often with big personalities and strong opinions. I’ve learned to remain open to new ideas without losing confidence in my own perspective.
+Having worked in technology and accessibility for many years, there are concepts that have become second nature to me. For others, however, these same concepts may be entirely unfamiliar. It’s important not to lose sight of that difference.
 
-There’s value in standing your ground when you believe in a decision, but there’s just as much value in recognizing what others bring to the conversation. Being thoughtful, tactful, and prepared to support your reasoning with research helps build mutual trust.
+I’ve learned that effective education requires a consulting mindset. Taking the time to understand someone’s existing knowledge allows me to adapt how I communicate and provide guidance that is relevant to their work. This requires patience, active listening, and an awareness that what seems intuitive to me may not be intuitive to someone else.
 
-As an accessibility engineer, I’ve learned the importance of understanding the priorities and challenges of everyone involved. Accessibility is a shared responsibility. When developers and designers understand how their individual contributions support a common goal, accessibility becomes part of the team’s collective approach rather than the responsibility of a single advocate.
+## Empowering others through understanding
 
-## Lessons beyond the workplace
+Whether we’re discussing color contrast or heading hierarchy, explaining the human impact behind accessibility requirements gives them greater meaning. These conversations are ultimately about how people perceive, navigate, and understand digital experiences.
 
-One of the unexpected benefits of working in technology and accessibility is how much it has influenced my personal growth. Learning to navigate different personalities, perspectives, and challenging conversations has taught me to listen with greater intention, question my assumptions, and approach differences with empathy.
+Regardless of your area of expertise, I believe there’s tremendous value in communicating the why before the how. We all want to understand and be understood, and recognizing that shared human experience can make us more thoughtful educators.
 
-These lessons have carried into my personal life. I’ve become more comfortable with differing opinions and more appreciative of what others can teach me. Whether in our professional or personal lives, meaningful relationships are built on trust, mutual respect, and a willingness to learn from one another.
+To me, the goal of education is to equip others with the knowledge and confidence to apply what they’ve learned independently.
