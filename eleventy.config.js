@@ -5,6 +5,9 @@ module.exports = function (eleventyConfig) {
 
   const htmlmin = require("html-minifier");
 
+  eleventyConfig.addPassthroughCopy("sitemap.xml");
+  eleventyConfig.addPassthroughCopy("robots.txt");
+
   eleventyConfig.addPassthroughCopy({ "src/_public": "/" });
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "/" });
   eleventyConfig.addPassthroughCopy({ "src/posts/img": "/posts/img" });
@@ -34,7 +37,7 @@ module.exports = function (eleventyConfig) {
       html: true,
       linkify: true,
       typographer: true,
-    }).use(markdownItAnchor, {})
+    }).use(markdownItAnchor, {}),
   );
 
   // minify HTML output
@@ -63,7 +66,7 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("postDate", (dateObj) => {
     return DateTime.fromJSDate(dateObj, { zone: "utc" }).toLocaleString(
-      DateTime.DATE_FULL
+      DateTime.DATE_FULL,
     );
   });
 
