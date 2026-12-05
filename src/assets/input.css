@@ -186,14 +186,6 @@ strong {
   @apply text-3xl;
 }
 
-/* Section Styles */
-
-.beyond-the-code-section {
-  background: var(--forest);
-  color: white;
-  @apply py-12 mx-4 rounded-md;
-}
-
 /* Responsive Styles */
 
 @media (max-width: 640px) {
