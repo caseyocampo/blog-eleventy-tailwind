@@ -110,7 +110,7 @@ header {
 }
 
 header nav ul li a {
-  @apply text-2xl py-2 px-4 no-underline;
+  @apply no-underline;
 }
 
 main article h2 {
@@ -205,5 +205,309 @@ strong {
   .about-description p,
   .about-description a {
     @apply text-2xl;
+  }
+}
+
+/* ========================================
+   Motion design tokens
+   ======================================== */
+
+:root {
+  --motion-fast: 150ms;
+  --motion-normal: 250ms;
+  --motion-slow: 600ms;
+  --motion-distance: 8px;
+  --motion-ease: cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+/* ========================================
+   Keyframes
+   ======================================== */
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   Static interaction states
+
+   Available regardless of motion preference.
+   ======================================== */
+
+#main a:focus-visible {
+  outline: 3px solid #a13d15;
+  outline-offset: 5px;
+}
+
+/* Primary hero button */
+
+#main > section:first-of-type a.bg-forest:hover {
+  background-color: #193d2b;
+}
+
+/* Hero links and note links */
+
+#main > section:first-of-type a:hover,
+#notes a:hover,
+#notes a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Inverse focus indicator */
+
+#about a:focus-visible {
+  outline-color: #f8f7f2;
+}
+
+/* ========================================
+   Motion-enabled experience
+   ======================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* ----------------------------------------
+     Hero entrance
+     ---------------------------------------- */
+
+  /* Accessibility Engineer & Developer */
+
+  #main > section:first-of-type > div > p:first-child {
+    animation: fade-in-up var(--motion-slow) var(--motion-ease) backwards;
+  }
+
+  /* Building a web that works for everyone */
+
+  #main > section:first-of-type > div > p.font-serif {
+    animation: fade-in-up var(--motion-slow) var(--motion-ease) 80ms backwards;
+  }
+
+  /* Introduction */
+
+  #main > section:first-of-type > div > p.mb-16 {
+    animation: fade-in-up var(--motion-slow) var(--motion-ease) 160ms backwards;
+  }
+
+  /* Hero actions */
+
+  #main > section:first-of-type > div > div.mb-16 {
+    animation: fade-in-up var(--motion-slow) var(--motion-ease) 240ms backwards;
+  }
+
+  /* Horizontal divider */
+
+  #main > section:first-of-type hr {
+    animation: fade-in-up var(--motion-slow) var(--motion-ease) 280ms backwards;
+  }
+
+  /* Current employment */
+
+  #main > section:first-of-type > div > div:last-child {
+    animation: fade-in-up var(--motion-slow) var(--motion-ease) 320ms backwards;
+  }
+
+  /* ----------------------------------------
+     Hero buttons
+     ---------------------------------------- */
+
+  #main > section:first-of-type a {
+    transition:
+      background-color var(--motion-fast) ease,
+      box-shadow var(--motion-normal) ease;
+  }
+
+  /* ----------------------------------------
+     Notes
+     ---------------------------------------- */
+
+  #notes a {
+    transition:
+      text-underline-offset var(--motion-fast) ease,
+      text-decoration-color var(--motion-fast) ease;
+  }
+
+  #notes a > span {
+    display: inline-block;
+
+    transition: transform var(--motion-normal) var(--motion-ease);
+  }
+}
+
+/* ========================================
+   Pointer-based hover effects
+
+   Avoid sticky hover effects on touchscreens.
+   ======================================== */
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  /* Primary button */
+
+  #main > section:first-of-type a.bg-forest:hover {
+    box-shadow: 0 4px 12px rgb(21 27 23 / 0.12);
+  }
+
+  /* Notes arrow */
+
+  #notes a:hover > span {
+    transform: translate(3px, -3px);
+  }
+
+  #notes a:hover {
+    text-underline-offset: 6px;
+  }
+}
+
+/* ========================================
+   Keyboard accessibility
+
+   Immediately reveal hero content when
+   keyboard focus enters the section.
+   ======================================== */
+
+#main > section:first-of-type:focus-within > div > * {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+
+#main a:focus-visible {
+  transition: none;
+}
+
+/* ========================================
+   Reduced motion
+
+   Disable nonessential motion while
+   preserving visual interaction feedback.
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  #main,
+  #main *,
+  #main *::before,
+  #main *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ========================================
+   Forced colors / High contrast mode
+   ======================================== */
+
+@media (forced-colors: active) {
+  #main a:focus-visible,
+  #about a:focus-visible {
+    outline-color: Highlight;
+  }
+
+  #main > section:first-of-type a.bg-forest {
+    border: 1px solid ButtonText;
+  }
+
+  #expertise .bg-ivory {
+    border-color: CanvasText;
+    box-shadow: none;
+  }
+}
+
+/* NAV LINKS */
+
+/* ========================================
+   Navigation link interaction
+   ======================================== */
+
+#menu-list .nav-link {
+  position: relative;
+  text-decoration: none;
+}
+
+#menu-list .nav-link::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+/* Keyboard focus remains immediate */
+
+#menu-list .nav-link:focus-visible {
+  outline: 3px solid #a13d15;
+  outline-offset: 5px;
+}
+
+#menu-list .nav-link:focus-visible::after {
+  transform: scaleX(1);
+  transition: none;
+}
+
+/* Pointer interaction */
+
+@media (hover: hover) and (pointer: fine) {
+  #menu-list .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+/* Motion-enabled experience */
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  #menu-list .nav-link:not(:focus-visible)::after {
+    transition: transform var(--motion-normal, 250ms)
+      var(--motion-ease, ease-out);
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  #menu-list .nav-link,
+  #menu-list .nav-link::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Mobile navigation */
+
+@media (max-width: 639px) {
+  #menu-list .nav-link::after {
+    display: none;
+  }
+
+  #menu-list .nav-link:hover,
+  #menu-list .nav-link:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
+
+/* Windows High Contrast / Forced Colors */
+
+@media (forced-colors: active) {
+  #menu-list .nav-link::after {
+    background-color: LinkText;
+  }
+
+  #menu-list .nav-link:focus-visible {
+    outline-color: Highlight;
   }
 }
