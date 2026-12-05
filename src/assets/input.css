@@ -3,505 +3,544 @@
 @tailwind utilities;
 
 :root {
-  /* Color palette */
   --color-ivory: #f8f7f2;
   --color-sage: #e9ede5;
   --color-forest: #284b38;
   --color-ink: #151b17;
-
-  /* Semantic colors */
   --bg-primary: var(--color-ivory);
   --bg-secondary: var(--color-sage);
   --bg-inverse: var(--color-forest);
   --bg-card: var(--color-ivory);
   --text-primary: var(--color-ink);
   --text-inverse: #ffffff;
-
-  /* Typography */
   --font-sans: Arial, Helvetica, sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
   --font-mono: Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-}
-
-.font-sans {
-  font-family: var(--font-sans), system-ui, sans-serif;
-}
-
-.font-serif {
-  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
-}
-
-.font-mono {
-  font-family: var(--font-mono), monospace, sans-serif;
-}
-
-.bg-forest {
-  background-color: var(--color-forest);
-}
-
-.bg-sage {
-  background-color: var(--color-sage);
-}
-
-.bg-ivory {
-  background-color: var(--color-ivory);
-}
-
-.color-forest {
-  color: var(--color-forest);
-}
-
-.color-ivory {
-  color: var(--color-ivory);
-}
-
-/* Base Styles */
-
-h1 {
-  @apply text-6xl mb-8;
-}
-
-h2 {
-  @apply text-5xl;
-}
-
-h3 {
-  @apply text-2xl;
-}
-
-details {
-  @apply rounded-md border border-stone-200 mb-4;
-}
-
-.page details ul {
-  @apply ml-8 p-4;
-}
-
-details summary {
-  @apply cursor-pointer p-4;
-}
-
-details[open] summary {
-  @apply mb-0 border-b border-stone-200;
-}
-
-details,
-p,
-a,
-li,
-button,
-span {
-  @apply text-2xl;
-  font-family: var(--font-sans), system-ui, sans-serif;
-}
-
-a {
-  @apply underline text-2xl break-words;
-}
-
-header {
-  @apply border-b border-stone-200;
-}
-
-header nav ul li a {
-  @apply no-underline;
-}
-
-main article h2 {
-  @apply mt-16 mb-8;
-}
-
-img {
-  height: auto;
-}
-
-code {
-  @apply text-xl inline-block  px-2 py-0.5;
-  font-family: var(--font-mono), monospace, sans-serif;
-  -webkit-overflow-scrolling: touch;
-}
-
-main ul,
-article ul {
-  @apply list-outside list-disc ml-6 my-8;
-}
-
-main h3 {
-  @apply mt-8 mb-4;
-}
-
-main p,
-main a,
-main li,
-footer li {
-  @apply mb-5 leading-snug;
-}
-
-article img {
-  @apply mb-6 rounded-md shadow-md w-full max-w-xl;
-}
-
-blockquote {
-  @apply ml-8 my-8;
-}
-
-b,
-strong {
-  @apply font-bold;
-}
-
-/* Custom Style */
-.code-block {
-  @apply block overflow-scroll mt-4;
-}
-
-/* Table of Contens */
-.toc ol {
-  @apply list-disc list-outside ml-6;
-}
-
-.toc ol li ol {
-  @apply list-disc list-outside mt-2 ml-8;
-}
-
-.font-mono {
-  font-family: var(--font-mono), monospace, sans-serif;
-}
-
-.about-description a {
-  @apply text-3xl;
-}
-
-/* Responsive Styles */
-
-@media (max-width: 640px) {
-  h1 {
-    @apply text-5xl;
-  }
-
-  h2 {
-    @apply text-3xl;
-  }
-
-  h3 {
-    @apply text-2xl;
-  }
-
-  header {
-    @apply pt-6 pb-4;
-  }
-
-  p,
-  a,
-  li,
-  button,
-  span,
-  .about-description p,
-  .about-description a {
-    @apply text-2xl;
-  }
-}
-
-/* ========================================
-   Motion design tokens
-   ======================================== */
-
-:root {
   --motion-fast: 150ms;
   --motion-normal: 250ms;
   --motion-slow: 600ms;
   --motion-distance: 8px;
   --motion-ease: cubic-bezier(0.2, 0.65, 0.3, 1);
+  --page-gutter: clamp(1rem, 4vw, 2rem);
+  --section-space: clamp(3rem, 8vw, 6rem);
 }
 
-/* ========================================
-   Keyframes
-   ======================================== */
-
-@keyframes fade-in-up {
-  from {
-    opacity: 0;
-    transform: translateY(var(--motion-distance));
+/* Base layer: utilities can override these defaults. */
+@layer base {
+  html {
+    background: var(--bg-primary);
+    color: var(--text-primary);
   }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 3.75rem);
+    margin-bottom: 2rem;
+    line-height: 1.12;
+  }
+  h2 {
+    font-size: clamp(1.875rem, 4vw, 3rem);
+    line-height: 1.2;
+  }
+  h3 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+  p,
+  li,
+  a,
+  button,
+  span,
+  details {
+    font-family: inherit;
+  }
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    overflow-wrap: anywhere;
+  }
+  header {
+    @apply border-b border-stone-200;
+  }
+  header nav ul li a {
+    text-decoration: none;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  details {
+    @apply rounded-md border border-stone-200 mb-4;
+  }
+  details summary {
+    @apply cursor-pointer p-4;
+  }
+  details[open] summary {
+    @apply mb-0 border-b border-stone-200;
+  }
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    overflow-wrap: anywhere;
+  }
+  pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  pre code {
+    overflow-wrap: normal;
+  }
+  b,
+  strong {
+    font-weight: 700;
+  }
+  :focus-visible {
+    outline: 3px solid #a13d15;
+    outline-offset: 4px;
+  }
+  @media (min-width: 1024px) {
+    body {
+      font-size: 1.5rem;
+    }
   }
 }
 
-/* ========================================
-   Static interaction states
+/* Existing custom utilities. */
+.font-sans {
+  font-family: var(--font-sans);
+}
+.font-serif {
+  font-family: var(--font-serif);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+.bg-forest {
+  background-color: var(--color-forest);
+}
+.bg-sage {
+  background-color: var(--color-sage);
+}
+.bg-ivory {
+  background-color: var(--color-ivory);
+}
+.color-forest {
+  color: var(--color-forest);
+}
+.color-ivory {
+  color: var(--color-ivory);
+}
+.color-ink {
+  color: var(--color-ink);
+}
 
-   Available regardless of motion preference.
-   ======================================== */
+/* Article / legacy page styles: do not impose margins on homepage links. */
+@layer components {
+  .page details ul {
+    @apply ml-8 p-4;
+  }
+  main article h2 {
+    @apply mt-16 mb-8;
+  }
+  main article h3,
+  .page h3 {
+    @apply mt-8 mb-4;
+  }
+  main article ul,
+  .page ul {
+    @apply list-outside list-disc ml-6 my-8;
+  }
+  main article p,
+  main article li,
+  .page p {
+    @apply mb-5 leading-snug;
+  }
+  article img {
+    @apply mb-6 rounded-md shadow-md w-full max-w-xl;
+  }
+  blockquote {
+    margin: 2rem 0 2rem clamp(1rem, 4vw, 2rem);
+  }
+  .code-block {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    margin-top: 1rem;
+  }
+  .toc ol {
+    @apply list-disc list-outside ml-6;
+  }
+  .toc ol li ol {
+    @apply list-disc list-outside mt-2 ml-8;
+  }
+  .about-description a {
+    font-size: clamp(1.125rem, 3vw, 1.875rem);
+  }
+}
 
+/* Header: preserve hidden mobile menu and its JS-controlled state. */
+header nav > div {
+  min-width: 0;
+  gap: 1rem;
+  align-items: center;
+}
+header nav > div > a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#menu-btn {
+  flex-shrink: 0;
+  min-height: 44px;
+}
+#menu-list,
+#menu-list > li {
+  flex-shrink: 0;
+}
+#menu-list .nav-link {
+  position: relative;
+  text-decoration: none;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.5;
+}
+@media (min-width: 640px) {
+  header nav {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(0.75rem, 2vw, 2rem);
+  }
+  header nav > div {
+    width: auto;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  header nav > div > a {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  header nav > div > a > span {
+    font-size: clamp(1.125rem, 3vw, 1.875rem);
+  }
+  #menu-list {
+    width: auto;
+    margin: 0 0 0 auto;
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+  #menu-list .nav-link {
+    width: auto;
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 639px) {
+  #menu-list {
+    width: 100%;
+  }
+  #menu-list .nav-link {
+    width: 100%;
+  }
+}
+#menu-list .nav-link:hover,
+#menu-list .nav-link:focus-visible {
+  text-decoration: underline;
+}
+
+/* Homepage: scoped to the supplied section structure. */
+#main:has(> #expertise) > section {
+  padding-block: var(--section-space);
+}
+#main:has(> #expertise) > section:first-of-type > div {
+  margin-inline: auto;
+  width: calc(100% - 2 * var(--page-gutter));
+  min-width: 0;
+}
+#main:has(> #expertise) > section:first-of-type > div > :is(p, h1).font-serif {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+#main:has(> #expertise)
+  > section:first-of-type
+  > div
+  > :is(p, h1).font-serif
+  span {
+  font-size: inherit;
+  line-height: inherit;
+}
+#main:has(> #expertise) > section:first-of-type > div > p.mb-16 {
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+#main:has(> #expertise) > section:first-of-type > div > div.mb-16 {
+  flex-wrap: wrap;
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+#main:has(> #expertise) > section:first-of-type > div > div.mb-16 > a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+#main:has(> #expertise) > section:first-of-type > div > div:last-child {
+  align-items: flex-start;
+}
+#main:has(> #expertise) > section:first-of-type > div > div:last-child svg {
+  margin-top: 0.4em;
+}
+#main:has(> #expertise) > section:first-of-type > div > div:last-child p {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Expertise: one, two, then three columns. */
+#expertise > div {
+  width: calc(100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+}
+#expertise > div:last-child {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+#expertise .bg-ivory {
+  margin-inline: 0;
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  overflow-wrap: anywhere;
+}
+#expertise .bg-ivory h3 {
+  margin-block: 0.75rem;
+}
+#expertise h2,
+#notes > div:first-child > p,
+#about > div > p.font-serif,
+#contact > p.font-serif {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+#notes {
+  width: calc(100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+  min-width: 0;
+}
+#notes a {
+  overflow-wrap: anywhere;
+}
+#notes a > span {
+  display: inline-block;
+}
+#about {
+  padding-inline: var(--page-gutter);
+}
+#about > div {
+  min-width: 0;
+}
+#about p {
+  overflow-wrap: anywhere;
+}
+#contact {
+  min-width: 0;
+  margin-block: var(--section-space);
+}
+#contact a {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 0.5rem;
+}
+footer p {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 639px) {
+  #main:has(> #expertise) > section:first-of-type > div > div.mb-16 {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #main:has(> #expertise) > section:first-of-type > div > div.mb-16 > a {
+    width: 100%;
+    padding-inline: 1rem;
+  }
+  #about > div > p:last-child {
+    line-height: 1.65;
+  }
+  #notes > div:last-child {
+    padding-bottom: 2rem;
+  }
+  #menu-list .nav-link {
+    margin-bottom: 0.5rem;
+  }
+}
+@media (min-width: 640px) {
+  #expertise > div:last-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  #expertise > div:last-child {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #main:has(> #expertise) > section:first-of-type {
+    padding-bottom: 3rem;
+  }
+}
+
+/* Static interaction states, independent of motion preferences. */
 #main a:focus-visible {
-  outline: 3px solid #a13d15;
   outline-offset: 5px;
 }
-
-/* Primary hero button */
-
 #main > section:first-of-type a.bg-forest:hover {
   background-color: #193d2b;
 }
-
-/* Hero links and note links */
-
 #main > section:first-of-type a:hover,
 #notes a:hover,
 #notes a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-
-/* Inverse focus indicator */
-
 #about a:focus-visible {
-  outline-color: #f8f7f2;
+  outline-color: var(--color-ivory);
 }
 
-/* ========================================
-   Motion-enabled experience
-   ======================================== */
+/* Desktop navigation underline. */
+@media (min-width: 640px) {
+  #menu-list .nav-link:hover,
+  #menu-list .nav-link:focus-visible {
+    text-decoration: none;
+  }
+  #menu-list .nav-link::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 2px;
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    pointer-events: none;
+  }
+  #menu-list .nav-link:focus-visible::after {
+    transform: scaleX(1);
+    transition: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    #menu-list .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+    #menu-list .nav-link:not(:focus-visible)::after {
+      transition: transform var(--motion-normal) var(--motion-ease);
+    }
+  }
+}
 
+/* Motion: only enabled when explicitly permitted by user preference. */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
-  /* ----------------------------------------
-     Hero entrance
-     ---------------------------------------- */
-
-  /* Accessibility Engineer & Developer */
-
-  #main > section:first-of-type > div > p:first-child {
+  #main:has(> #expertise) > section:first-of-type > div > p:first-child {
     animation: fade-in-up var(--motion-slow) var(--motion-ease) backwards;
   }
-
-  /* Building a web that works for everyone */
-
-  #main > section:first-of-type > div > p.font-serif {
+  #main:has(> #expertise)
+    > section:first-of-type
+    > div
+    > :is(p, h1).font-serif {
     animation: fade-in-up var(--motion-slow) var(--motion-ease) 80ms backwards;
   }
-
-  /* Introduction */
-
-  #main > section:first-of-type > div > p.mb-16 {
+  #main:has(> #expertise) > section:first-of-type > div > p.mb-16 {
     animation: fade-in-up var(--motion-slow) var(--motion-ease) 160ms backwards;
   }
-
-  /* Hero actions */
-
-  #main > section:first-of-type > div > div.mb-16 {
+  #main:has(> #expertise) > section:first-of-type > div > div.mb-16 {
     animation: fade-in-up var(--motion-slow) var(--motion-ease) 240ms backwards;
   }
-
-  /* Horizontal divider */
-
-  #main > section:first-of-type hr {
+  #main:has(> #expertise) > section:first-of-type hr {
     animation: fade-in-up var(--motion-slow) var(--motion-ease) 280ms backwards;
   }
-
-  /* Current employment */
-
-  #main > section:first-of-type > div > div:last-child {
+  #main:has(> #expertise) > section:first-of-type > div > div:last-child {
     animation: fade-in-up var(--motion-slow) var(--motion-ease) 320ms backwards;
   }
-
-  /* ----------------------------------------
-     Hero buttons
-     ---------------------------------------- */
-
   #main > section:first-of-type a {
     transition:
       background-color var(--motion-fast) ease,
       box-shadow var(--motion-normal) ease;
   }
-
-  /* ----------------------------------------
-     Notes
-     ---------------------------------------- */
-
   #notes a {
-    transition:
-      text-underline-offset var(--motion-fast) ease,
-      text-decoration-color var(--motion-fast) ease;
+    transition: text-underline-offset var(--motion-fast) ease;
   }
-
   #notes a > span {
-    display: inline-block;
-
     transition: transform var(--motion-normal) var(--motion-ease);
   }
 }
-
-/* ========================================
-   Pointer-based hover effects
-
-   Avoid sticky hover effects on touchscreens.
-   ======================================== */
-
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  /* Primary button */
-
   #main > section:first-of-type a.bg-forest:hover {
     box-shadow: 0 4px 12px rgb(21 27 23 / 0.12);
   }
-
-  /* Notes arrow */
-
   #notes a:hover > span {
     transform: translate(3px, -3px);
   }
-
   #notes a:hover {
     text-underline-offset: 6px;
   }
 }
-
-/* ========================================
-   Keyboard accessibility
-
-   Immediately reveal hero content when
-   keyboard focus enters the section.
-   ======================================== */
-
-#main > section:first-of-type:focus-within > div > * {
+#main:has(> #expertise) > section:first-of-type:focus-within > div > * {
   animation: none;
   opacity: 1;
   transform: none;
 }
-
 #main a:focus-visible {
   transition: none;
 }
-
-/* ========================================
-   Reduced motion
-
-   Disable nonessential motion while
-   preserving visual interaction feedback.
-   ======================================== */
-
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto !important;
-  }
-
+  html,
+  body,
   #main,
   #main *,
   #main *::before,
-  #main *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-/* ========================================
-   Forced colors / High contrast mode
-   ======================================== */
-
-@media (forced-colors: active) {
-  #main a:focus-visible,
-  #about a:focus-visible {
-    outline-color: Highlight;
-  }
-
-  #main > section:first-of-type a.bg-forest {
-    border: 1px solid ButtonText;
-  }
-
-  #expertise .bg-ivory {
-    border-color: CanvasText;
-    box-shadow: none;
-  }
-}
-
-/* NAV LINKS */
-
-/* ========================================
-   Navigation link interaction
-   ======================================== */
-
-#menu-list .nav-link {
-  position: relative;
-  text-decoration: none;
-}
-
-#menu-list .nav-link::after {
-  content: "";
-  position: absolute;
-  inset-inline-start: 0;
-  bottom: -4px;
-  width: 100%;
-  height: 2px;
-  background-color: currentColor;
-  transform: scaleX(0);
-  transform-origin: left;
-  pointer-events: none;
-}
-
-/* Keyboard focus remains immediate */
-
-#menu-list .nav-link:focus-visible {
-  outline: 3px solid #a13d15;
-  outline-offset: 5px;
-}
-
-#menu-list .nav-link:focus-visible::after {
-  transform: scaleX(1);
-  transition: none;
-}
-
-/* Pointer interaction */
-
-@media (hover: hover) and (pointer: fine) {
-  #menu-list .nav-link:hover::after {
-    transform: scaleX(1);
-  }
-}
-
-/* Motion-enabled experience */
-
-@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  #menu-list .nav-link:not(:focus-visible)::after {
-    transition: transform var(--motion-normal, 250ms)
-      var(--motion-ease, ease-out);
-  }
-}
-
-/* Reduced motion */
-
-@media (prefers-reduced-motion: reduce) {
+  #main *::after,
   #menu-list .nav-link,
   #menu-list .nav-link::after {
     animation: none !important;
     transition: none !important;
+    scroll-behavior: auto !important;
   }
 }
-
-/* Mobile navigation */
-
-@media (max-width: 639px) {
-  #menu-list .nav-link::after {
-    display: none;
-  }
-
-  #menu-list .nav-link:hover,
-  #menu-list .nav-link:focus-visible {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-}
-
-/* Windows High Contrast / Forced Colors */
-
 @media (forced-colors: active) {
+  :focus-visible,
+  #main a:focus-visible,
+  #about a:focus-visible {
+    outline-color: Highlight;
+  }
+  #main > section:first-of-type a.bg-forest {
+    border: 1px solid ButtonText;
+  }
+  #expertise .bg-ivory {
+    border-color: CanvasText;
+    box-shadow: none;
+  }
   #menu-list .nav-link::after {
     background-color: LinkText;
-  }
-
-  #menu-list .nav-link:focus-visible {
-    outline-color: Highlight;
   }
 }
